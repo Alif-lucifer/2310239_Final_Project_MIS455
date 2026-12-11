@@ -19,3 +19,44 @@
             <span>Recipes from around the world</span>
         </div>
     </header>
+    <!-- Main part -->
+    <main class="container my-4">
+
+        <!-- Intro section -->
+        <section class="text-center py-4">
+            <h2 class="display-5 fw-bold">Don't know what to cook?</h2>
+            <p class="lead">
+            Search any meal by name and get its photo and full cooking instructions in one place.
+            </p>
+        </section>
+
+        <!-- Search box -->
+        <div class="search-box p-4 mb-4">
+            <h3 class="text-center mb-3">Find Your Meal</h3>
+            <div class="row g-3">
+                <div class="col-md-5">
+                    <label for="searchInput" class="form-label">Meal name</label>
+                    <input type="text" id="searchInput" class="form-control" placeholder="Example: chicken, pasta, cake">
+                </div>
+                <div class="col-md-5">
+                    <label for="countInput" class="form-label">How many results do you want to see?</label>
+                    <input type="number" id="countInput" class="form-control" min="1" value="3">
+                </div>
+                <div class="col-md-2 d-flex align-items-end">
+                    <button id="searchBtn" class="btn btn-gold w-100" onclick="searchMeal()">Search</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Message (error or result count) -->
+        <p id="message" class="text-center"></p>
+
+        <!-- Meal cards will be added here by JavaScript -->
+        <div id="displayArea" class="row g-4"></div>
+
+        <!-- SHOW ALL button (hidden at first) -->
+        <div class="text-center my-4">
+            <button id="showAllBtn" class="btn btn-gold" onclick="showAll()" style="display: none;">SHOW ALL</button>
+        </div>
+
+    </main>
